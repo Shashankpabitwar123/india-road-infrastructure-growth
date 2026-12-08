@@ -1,0 +1,20 @@
+{
+  "README.md": "9a43b0e5181dcc5e38d0a912a6b8155dc9e922871fdb8d0a7918ec19b66492e0",
+  ".gitignore": "d326a951921b38a1714007d690d74ca056f2ad670e4c8d6b774e843899f3b685",
+  "tableau/India_Road_Infrastructure.twbx": "a585fae5cd9d86087da3c6ed56f91296faf27ce4f1371079d8c4536d9904a664",
+  "tableau/README.md": "d415c9bad69a1dc8829dc1313708720e3d8cec18c6f9caef6a4143b420ec4acc",
+  "docs/release_status.md": "610b1acdee450004d38db268f6a4aea35ba6902d2b0262b19318cd0f1eb49306",
+  "docs/methodology_and_limitations.md": "5ab31e4356275ee0f21fc819d6b702e43fcdab698998513bd02029332ee21e52",
+  "docs/project_story.md": "f1e87be86d3d465db45cbda6b97c9e8030c1b467ac9723a34199b9cc9fca9875",
+  "scripts/verify_release.py": "ad301b86f7102107683591232759f99a3c80a4105f46aa2983a3973bb8deab4a",
+  "data/states.csv.gz": "0d34e616a0ee3e90fe95456a8cd1f9051680a07c219951eb3ba07a2920aae859",
+  "data/README.md": "a2ba89e5955a4f2161816f6e73e7c77685928083439689c73228d7582de5af78",
+  "data/records.csv.gz": "67857bf263b75df79ddbd4f807a9d6f5a561bbc23ef37e96095b5605214f6120",
+  "data/catalog.csv.gz": "de730cedab70275a0c8a628f2e929136afad36147495cf34a583caae00b7106f",
+  "data/annual.csv.gz": "fdc4e1b70e75d66cdf423546ea4e6ec05118372915d2607959e2d303b64d3454",
+  "data/source-links.csv": "ef209817b2be039ece200275e269669811e5a5f34c28e9f6d274fc4596b01048",
+  "data/data_dictionary.json": "e058d9f9cda3534a9ab5fa220503ad875fbf52a722a30cdefe2a34067e719972",
+  "data/routes.csv.gz": "e311a56f5df04dbc13eef8341035af1c26487c4a3ecbdc9ead17dbbf500e005a",
+  "docs/evidence/release.json": "bb2497885ae1c8a4317839d395eda7e878abbcd9ba79b598807220894f809684",
+  "docs/images/tableau-dashboard.png": "2cf63ef86eb84ec26f5573b1b0efa634e9c0e78aca6b0e29e252c59163b2eb38"
+}

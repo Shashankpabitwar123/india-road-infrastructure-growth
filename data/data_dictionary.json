@@ -1,0 +1,278 @@
+[
+  {
+    "file": "data/catalog.csv.gz",
+    "datasource": "Catalog",
+    "rows": 52,
+    "columns": [
+      {
+        "name": "Name",
+        "type": "TEXT"
+      },
+      {
+        "name": "States",
+        "type": "TEXT"
+      },
+      {
+        "name": "Length",
+        "type": "TEXT"
+      },
+      {
+        "name": "Status",
+        "type": "TEXT"
+      },
+      {
+        "name": "Date",
+        "type": "TEXT"
+      },
+      {
+        "name": "Source",
+        "type": "TEXT"
+      },
+      {
+        "name": "Mapped",
+        "type": "TEXT"
+      },
+      {
+        "name": "Scope",
+        "type": "TEXT"
+      },
+      {
+        "name": "History",
+        "type": "TEXT"
+      }
+    ],
+    "extract_sha256": "0c7a4c4544841308224499144aad11f54ee60ed073e788d6da0b1bee3dc10792"
+  },
+  {
+    "file": "data/states.csv.gz",
+    "datasource": "States",
+    "rows": 18756,
+    "columns": [
+      {
+        "name": "Scope",
+        "type": "TEXT"
+      },
+      {
+        "name": "State",
+        "type": "TEXT"
+      },
+      {
+        "name": "Part",
+        "type": "TEXT"
+      },
+      {
+        "name": "Vertex",
+        "type": "BIG_INT"
+      },
+      {
+        "name": "X",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Y",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Roads2016",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Roads2024",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Comparable",
+        "type": "BIG_INT"
+      },
+      {
+        "name": "Project count",
+        "type": "BIG_INT"
+      },
+      {
+        "name": "Roads2014",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Growth pct",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Rural2014",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Rural2025",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Rural growth",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Label X",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Label Y",
+        "type": "DOUBLE"
+      }
+    ],
+    "extract_sha256": "1aebd5e9685157e491271e32bdac94c495d1af593827f5fa2c162f244fa8ea84"
+  },
+  {
+    "file": "data/routes.csv.gz",
+    "datasource": "Routes",
+    "rows": 38886,
+    "columns": [
+      {
+        "name": "Scope",
+        "type": "TEXT"
+      },
+      {
+        "name": "Layer",
+        "type": "TEXT"
+      },
+      {
+        "name": "Name",
+        "type": "TEXT"
+      },
+      {
+        "name": "Part",
+        "type": "TEXT"
+      },
+      {
+        "name": "Vertex",
+        "type": "BIG_INT"
+      },
+      {
+        "name": "X",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Y",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Status",
+        "type": "TEXT"
+      },
+      {
+        "name": "Status date",
+        "type": "TEXT"
+      },
+      {
+        "name": "Status source",
+        "type": "TEXT"
+      },
+      {
+        "name": "Status note",
+        "type": "TEXT"
+      },
+      {
+        "name": "Road type",
+        "type": "TEXT"
+      },
+      {
+        "name": "Road details",
+        "type": "TEXT"
+      },
+      {
+        "name": "Road source",
+        "type": "TEXT"
+      }
+    ],
+    "extract_sha256": "1ece509a2a2ec9f99668ff0d723aa1e8f20fd6e7b2ef4413bc75c1c8b60fa462"
+  },
+  {
+    "file": "data/annual.csv.gz",
+    "datasource": "Annual",
+    "rows": 916,
+    "columns": [
+      {
+        "name": "State",
+        "type": "TEXT"
+      },
+      {
+        "name": "Year",
+        "type": "BIG_INT"
+      },
+      {
+        "name": "Value",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Period",
+        "type": "TEXT"
+      },
+      {
+        "name": "Source URL",
+        "type": "TEXT"
+      },
+      {
+        "name": "Segment",
+        "type": "BIG_INT"
+      },
+      {
+        "name": "Metric",
+        "type": "TEXT"
+      }
+    ],
+    "extract_sha256": "dd8ed22c3edb003b6e253559638ae90dda181ae75b983003cd184fed8b6bf13f"
+  },
+  {
+    "file": "data/records.csv.gz",
+    "datasource": "Records",
+    "rows": 5173,
+    "columns": [
+      {
+        "name": "Scope",
+        "type": "TEXT"
+      },
+      {
+        "name": "Category",
+        "type": "TEXT"
+      },
+      {
+        "name": "Ordinal",
+        "type": "BIG_INT"
+      },
+      {
+        "name": "Count",
+        "type": "BIG_INT"
+      },
+      {
+        "name": "Preview",
+        "type": "TEXT"
+      },
+      {
+        "name": "Details",
+        "type": "TEXT"
+      },
+      {
+        "name": "Source URL",
+        "type": "TEXT"
+      },
+      {
+        "name": "Title",
+        "type": "TEXT"
+      },
+      {
+        "name": "Date",
+        "type": "TEXT"
+      },
+      {
+        "name": "ID",
+        "type": "TEXT"
+      },
+      {
+        "name": "Full details",
+        "type": "TEXT"
+      },
+      {
+        "name": "Card title",
+        "type": "TEXT"
+      }
+    ],
+    "extract_sha256": "74755c942f2ef03661567e6243f690676f78fa8c1aea62a681d2e0fae4451256"
+  }
+]
